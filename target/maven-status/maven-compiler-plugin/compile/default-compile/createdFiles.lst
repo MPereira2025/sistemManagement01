@@ -1,0 +1,12 @@
+com\mycompany\sistemarolesypermisosg\logica\User_.class
+com\mycompany\sistemarolesypermisosg\GUI\Login$1.class
+com\mycompany\sistemarolesypermisosg\GUI\Login.class
+com\mycompany\sistemarolesypermisosg\logica\User.class
+com\mycompany\sistemarolesypermisosg\Persistencia\ControladoraPersistencia.class
+com\mycompany\sistemarolesypermisosg\Persistencia\exceptions\NonexistentEntityException.class
+com\mycompany\sistemarolesypermisosg\GUI\Login$2.class
+com\mycompany\sistemarolesypermisosg\Persistencia\exceptions\PreexistingEntityException.class
+com\mycompany\sistemarolesypermisosg\logica\Controladora.class
+com\mycompany\sistemarolesypermisosg\SistemaRolesYPermisosG.class
+com\mycompany\sistemarolesypermisosg\Persistencia\UserJpaController.class
+com\mycompany\sistemarolesypermisosg\Persistencia\exceptions\IllegalOrphanException.class
